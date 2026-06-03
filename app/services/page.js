@@ -13,7 +13,7 @@ export default function Service() {
   const services = [
     { id: "web-dev", label: "Web Development" },
     { id: "app-dev", label: "App Development" },
-    { id: "design", label: "Web/App Design" },
+    { id: "design", label:"Web/App Design" },
     { id: "seo", label: "SEO" },
   ];
 
